@@ -1,0 +1,135 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fdfdfd;
+}
+
+h1,
+h2,
+h3 {
+    text-align: center;
+}
+
+
+#zaglavlje {
+    background-color: #2b523e;
+    color: white;
+    padding: 20px;
+}
+
+.brand {
+    color: #ffe28a;
+    font-weight: 700;
+}
+
+
+.meni {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+}
+
+.meni li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.meni li a {
+    color: #ffe28a;
+    text-decoration: none;
+}
+
+a[data-tip="posebno"] {
+    font-weight: bold;
+    border-bottom: 2px solid #ffe28a;
+}
+
+a[data-tip="home"] {
+    color: #ffffff;
+}
+
+
+.tablica-knjiga {
+    width: 70%;
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+
+.tablica-knjiga th,
+.tablica-knjiga td {
+    border: 1px solid #444;
+    padding: 8px;
+}
+
+.tablica-knjiga thead tr {
+    background-color: #d6ead8;
+}
+
+.tablica-knjiga tbody tr:nth-child(2) {
+    background-color: #f0f0f0;
+}
+
+.promo {
+    float: right;
+    width: 20%;
+    background-color: #eaf8ec;
+    border-radius: 10px;
+    padding: 15px;
+    margin-right: 20px;
+    text-align: center;
+}
+
+.promo ol {
+    list-style: decimal;
+    text-align: left;
+}
+
+
+.forma-sekcija {
+    width: 70%;
+    margin: 20px auto;
+}
+
+form fieldset {
+    border: 2px solid #2b523e;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 5px;
+    margin-top: 3px;
+}
+
+
+button {
+    margin-top: 10px;
+    padding: 8px;
+    width: 100%;
+    background-color: #2b523e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+
+#podnozje {
+    clear: both;
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 15px;
+}
+
+.clear {
+    clear: both;
+}

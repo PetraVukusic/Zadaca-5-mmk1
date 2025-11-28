@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>BookCorner Knjižara</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header id="zaglavlje">
+        <h1><span class="brand">BookCorner</span> knjižara</h1>
+
+
+        <nav>
+            <ul class="meni">
+                <li><a>Početna</a></li>
+                <li><a>Katalog</a></li>
+                <li><a>Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="glavni">
+        <h2>Top naslovi</h2>
+        <table class="tablica-knjiga">
+            <thead>
+                <tr>
+                    <th>Naziv</th>
+                    <th>Autor</th>
+                    <th>Cijena</th>
+                    <th colspan="2">Ocjena</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Povratak Zmajeva <sub>2</sub></td>
+                    <td>Marko Horvat</td>
+                    <td>19.99 €</td>
+                    <td rowspan="2">⭐⭐⭐⭐</td>
+                    <td>Hit!</td>
+                </tr>
+                <tr>
+                    <td>Zvjezdane staze <sup>TM</sup></td>
+                    <td>Ana Marić</td>
+                    <td>14.50 €</td>
+                    <td>Najprodavanije</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <aside class="promo">
+        <h3>Posebna akcija</h3>
+        <ol>
+            <li>10% popusta na <strong>prvu</strong> kupnju</li>
+            <li>Bodovi vjernosti</li>
+            <li>Ekskluzivne <em>preporuke</em></li>
+        </ol>
+    </aside>
+
+    <div class="clear"></div>
+
+    <section class="forma-sekcija">
+        <form id="pretplata">
+            <fieldset>
+                <legend>Pretplata na newsletter</legend>
+
+                <label for="ime">Ime:</label>
+                <input type="text" id="ime" name="ime" placeholder="Unesi ime">
+
+                <label for="zanr">Omiljeni žanr:</label>
+                <input list="popis-zanrova" id="zanr" name="zanr">
+                <datalist id="popis-zanrova">
+                    <option value="Krimi"></option>
+                    <option value="Povijesni"></option>
+                    <option value="Znanstvena fantastika"></option>
+                </datalist>
+
+                <label for="nacin">Način dostave:</label>
+                <select id="nacin" name="nacin">
+                    <option value="email">Email</option>
+                    <option value="sms">SMS</option>
+                </select>
+
+                <button type="submit" value="Pošalji">Pošalji</button>
+            </fieldset>
+        </form>
+    </section>
+
+    <footer id="podnozje">
+        <p>&copy; 2025 BookCorner</p>
+    </footer>
+
+</body>
+
+</html>
